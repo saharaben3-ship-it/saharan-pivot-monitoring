@@ -28,7 +28,7 @@
 | 0.2 | 41% | 23% | 11% |
 | 0.3 | 69% | 34% | 11% |
 
-Real data, 2025/26: 32 alert episodes on 28 pivots. 12 are drops to bare soil (harvest or cut likely) and 20 are declines on vegetated fields that still need to be checked.
+Real data, 2025/26: 32 alert episodes on 28 pivots. 12 are drops to bare soil (harvest or cut likely) and 20 are declines on vegetated fields.
 
 ![Forecast error](figures/fig3_forecast_error.png)
 ![Detection rate](figures/fig4_detection_rate.png)
