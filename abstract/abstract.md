@@ -1,7 +1,7 @@
 # Can abnormal vegetation decline be detected early in Saharan pivot-irrigated fields? A Sentinel-2 and machine learning study around El Meniaa, Algeria
 
-**Author:** Sarra Benmansour, Université Abou Bekr Belkaid, Tlemcen
-**Supervisor:** [to be confirmed]
+**By:** Sarra Benmansour, Université Abou Bekr Belkaid, Tlemcen
+**Supervisor:** KAZI TANI L., KAZI TANI L. M.
 **Target:** NC2AI 2027, priority area: food security
 
 ## Abstract
