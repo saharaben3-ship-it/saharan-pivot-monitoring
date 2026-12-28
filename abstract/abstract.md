@@ -1,7 +1,7 @@
 # Machine Learning-Based Prediction and Early Detection of Vegetation Decline in Saharan Pivot-Irrigated Fields: A Sentinel-2 and ERA5-Land Study around El Meniaa, Algeria
 
 **By:** Sarra Benmansour, Université Abou Bekr Belkaid, Tlemcen
-**Supervisor:** KAZI TANI L., KAZI TANI L. M.
+**Supervisors:** KAZI TANI L., KAZI TANI L. M.
 **Target:** NC2AI 2027, priority area: food security
 
 ## Abstract
