@@ -16,17 +16,17 @@
 
 ## Results
 
-| Horizon | Seasonal mean MAE | Persistence MAE | LightGBM MAE | LightGBM MAE, vegetated dates |
-|---|---|---|---|---|
-| 5 days | 0.221 | 0.051 | **0.041** | 0.067 |
-| 10 days | 0.221 | 0.073 | **0.058** | 0.093 |
-| 15 days | 0.220 | 0.096 | **0.066** | 0.103 |
+| Horizon | Seasonal mean MAE | Median-of-3 MAE | Persistence MAE | LightGBM MAE | LightGBM MAE, vegetated dates |
+|---|---|---|---|---|---|
+| 5 days | 0.221 | 0.061 | 0.051 | **0.041** | 0.067 |
+| 10 days | 0.221 | 0.085 | 0.073 | **0.058** | 0.093 |
+| 15 days | 0.220 | 0.109 | 0.096 | **0.066** | 0.103 |
 
-| Injected NDVI drop | LightGBM detection | Persistence detection | Chance level |
-|---|---|---|---|
-| 0.1 | 19% | 14% | 11% |
-| 0.2 | 41% | 23% | 11% |
-| 0.3 | 69% | 34% | 11% |
+| Injected NDVI drop | LightGBM detection | Persistence detection | Median-of-3 detection | Chance level |
+|---|---|---|---|---|
+| 0.1 | 19% | 14% | 14% | 11% |
+| 0.2 | 41% | 23% | 21% | 11% |
+| 0.3 | 69% | 34% | 27% | 11% |
 
 A median-of-three-observations baseline performed worse than persistence, which was therefore retained as the reference.
 
