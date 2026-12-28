@@ -1,4 +1,4 @@
-# Machine Learning-Based Prediction and Early Detection of Vegetation Decline in Saharan Pivot-Irrigated Fields
+# Machine Learning-Based NDVI Forecasting and Detection of Vegetation Decline in Saharan Pivot-Irrigated Fields: A Sentinel-2 and ERA5-Land Study around El Meniaa, Algeria
 
 **Sentinel-2 time series, ERA5-Land weather and LightGBM, El Meniaa region, Algeria**
 
