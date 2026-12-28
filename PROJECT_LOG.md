@@ -13,6 +13,6 @@
 | 9 | Daily weather and ET0 | 197,105 pivot-days |
 | 10 | LightGBM forecasts at 5, 10 and 15 days | Better than persistence and seasonal mean |
 | 11 | Deviation detection and artificial anomalies | Useful for large drops only |
-| 12 | Results viewer | https://saharaben3-ship-it.github.io/saharan-pivot-monitoring.com |
+| 12 | Results viewer | https://saharaben3-ship-it.github.io/saharan-pivot-monitoring/ |
 
 
