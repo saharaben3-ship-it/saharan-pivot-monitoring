@@ -1,0 +1,11 @@
+# Can abnormal vegetation decline be detected early in Saharan pivot-irrigated fields? A Sentinel-2 and machine learning study around El Meniaa, Algeria
+
+**Author:** Sarra Benmansour, Université Abou Bekr Belkaid, Tlemcen
+**Supervisor:** [to be confirmed]
+**Target:** NC2AI 2027, priority area: food security
+
+## Abstract
+
+Center-pivot irrigation is expanding cereal production in the Algerian Sahara, yet field observations for monitoring these crops are scarce. This study asks whether the short-term vegetation trajectory of a pivot-irrigated field can be predicted accurately enough to detect abnormal declines early. We built time series for 79 manually selected pivots around El Meniaa from Sentinel-2 imagery (2019–2026) and ERA5-Land weather. LightGBM models were trained on five seasons, tuned on 2024/25 and tested on 2025/26 to forecast NDVI 5, 10 and 15 days ahead. Compared with persistence, the models reduced mean absolute error by about 20%, 21% and 31%, reaching 0.041, 0.058 and 0.066. An alert was raised when two consecutive observations fell well below the 10-day forecast. In a test with artificial anomalies, drops of 0.3 NDVI were detected within 30 days in 69% of cases, against 34% for a persistence-based detector, with a median delay of 12 days. Drops of 0.2 and 0.1 were detected in only 41% and 19% of cases, the latter close to the 11% chance level. The approach can therefore help prioritise fields showing large declines, but it is not yet an agronomic early-warning system: crop types are unverified and alerts have not been confirmed in the field. Field validation is the next step.
+
+**Keywords:** remote sensing, Sentinel-2, NDVI forecasting, LightGBM, anomaly detection, center-pivot irrigation, food security, Sahara
