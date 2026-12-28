@@ -4,7 +4,7 @@
 
 ## Research question
 
-> Can the next 5 to 15 days of vegetation growth (NDVI) of a pivot-irrigated field be predicted from satellite and weather history well enough to detect abnormal declines early?
+> To what extent can artificial intelligence, using historical satellite and weather data, predict vegetation dynamics (NDVI) in center-pivot-irrigated agricultural fields 5, 10, and 15 days ahead to detect abnormal vegetation declines at an early stage?"
 
 ## Short answer
 
