@@ -15,4 +15,4 @@
 | 11 | Deviation detection and artificial anomalies | Useful for large drops only |
 | 12 | Results viewer | `docs/index.html` |
 
-**Next:** visual and field check of alerts, literature review, full paper (deadline 15 January 2027).
+
