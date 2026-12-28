@@ -8,7 +8,7 @@
 
 ## Short answer
 
-**Forecasting: yes. Early detection: only for large declines, and not yet validated in the field.**
+**Forecasting: yes. Detection: only for large declines, and not yet validated in the field.**
 
 - LightGBM reduces the forecast error (MAE) compared with persistence by about 20% at 5 days, 21% at 10 days and 31% at 15 days (test season 2025/26).
 - Artificial NDVI drops of 0.3 are detected in 69% of cases (persistence: 34%), with a median delay of 12 days.
