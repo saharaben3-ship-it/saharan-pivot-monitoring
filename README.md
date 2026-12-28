@@ -1,4 +1,4 @@
-# Early detection of vegetation decline in Saharan pivot-irrigated fields
+# Machine Learning-Based Prediction for Early Detection of Vegetation Decline in Saharan Pivot-Irrigated Fields
 
 **Sentinel-2 time series, ERA5-Land weather and LightGBM, El Meniaa region, Algeria**
 
