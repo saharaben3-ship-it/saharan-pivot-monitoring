@@ -4,7 +4,7 @@
 
 ## Research question
 
-> To what extent can artificial intelligence, using historical satellite and weather data, predict vegetation dynamics (NDVI) in center-pivot-irrigated agricultural fields 5, 10, and 15 days ahead to detect abnormal vegetation declines at an early stage?"
+> Can machine learning models use historical Sentinel-2 NDVI time series and ERA5-Land weather data to forecast vegetation dynamics in center-pivot-irrigated fields 5, 10, and 15 days ahead and identify abnormal vegetation declines?
 
 ## Short answer
 
