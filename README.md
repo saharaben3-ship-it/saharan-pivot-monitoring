@@ -28,6 +28,7 @@
 | 0.2 | 41% | 23% | 11% |
 | 0.3 | 69% | 34% | 11% |
 
+A median-of-three-observations baseline performed worse than persistence, which was therefore retained as the reference.
 Real data, 2025/26: 32 alert episodes on 28 pivots. 12 are drops to bare soil (harvest or cut likely) and 20 are declines on vegetated fields.
 
 ![Forecast error](figures/fig3_forecast_error.png)
@@ -82,6 +83,7 @@ python 03_weather_et0.py
 python 04_train_models.py
 python 05_detect_anomalies.py
 python 06_build_dashboard.py
+python 07_baseline_median3.py
 python make_figures.py
 ```
 
