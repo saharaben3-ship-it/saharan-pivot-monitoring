@@ -48,7 +48,7 @@ Real data, 2025/26: 32 alert episodes on 28 pivots. 12 are drops to bare soil (h
 | 8 | Compute degree days and FAO-56 ET0 | `src/03_weather_et0.py` |
 | 9 | Train and evaluate the models | `src/04_train_models.py` |
 | 10 | Alerts and artificial-anomaly test | `src/05_detect_anomalies.py` |
-| 11 | Results viewer | `src/06_build_dashboard.py`, `[Link to results page](https://saharaben3-ship-it.github.io/saharan-pivot-monitoring/)` |
+| 11 | Results viewer | `src/06_build_dashboard.py`, `https://saharaben3-ship-it.github.io/saharan-pivot-monitoring/` |
 
 **Data split (by time):** training 2019/20 to 2023/24, tuning 2024/25, test 2025/26. A season runs from 1 September.
 
